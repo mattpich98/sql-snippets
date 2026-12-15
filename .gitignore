@@ -1,0 +1,5 @@
+# sql-snippets (mattpich98) local ignores
+*.swo
+.cache/
+*.db
+*.sqlite
